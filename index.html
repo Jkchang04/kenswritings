@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Testimony Writings</title>
+    <meta
+      name="description"
+      content="A personal collection of testimony writings, reflections, and stories of grace."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#writings">Skip to writings</a>
+
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Testimony Writings home">
+        Testimony Writings
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#writings">Writings</a>
+        <a href="#about">About</a>
+      </nav>
+    </header>
+
+    <main>
+      <div id="home-view">
+        <section class="hero" id="home" aria-labelledby="hero-title">
+          <div class="hero-overlay">
+            <div class="hero-inner">
+              <p class="eyebrow">Personal testimony</p>
+              <h1 id="hero-title">Testimony Writings</h1>
+              <p class="hero-copy">
+                Honest reflections on faith, healing, and the grace that keeps
+                meeting ordinary life.
+              </p>
+              <div class="hero-actions">
+                <a class="button button-primary" href="#writings">Read Writings</a>
+                <a class="button button-ghost" href="#about">About the Writer</a>
+              </div>
+              <p class="latest-note" id="latest-note"></p>
+            </div>
+          </div>
+        </section>
+
+        <section class="content-band" id="writings" aria-labelledby="writings-title">
+          <div class="section-inner">
+            <div class="section-heading">
+              <p class="eyebrow">Archive</p>
+              <h2 id="writings-title">Recent writings</h2>
+              <p>
+                A growing library of reflections, stories, and prayers shared
+                for anyone who needs a witness of hope.
+              </p>
+            </div>
+            <div class="featured-strip" id="featured-writing"></div>
+            <div class="writing-grid" id="writing-list"></div>
+          </div>
+        </section>
+
+        <section class="about-band" id="about" aria-labelledby="about-title">
+          <div class="about-inner">
+            <div>
+              <p class="eyebrow">About</p>
+              <h2 id="about-title">A quiet place for honest witness</h2>
+            </div>
+            <div class="about-copy">
+              <p>
+                These pieces are gathered as a personal testimony: a record of
+                what has been carried, restored, learned, and entrusted to God.
+              </p>
+              <p>
+                The writing is meant to be simple and generous, shared in the
+                hope that another person might feel less alone while reading.
+              </p>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <div class="reader-view is-hidden" id="reader-view" aria-live="polite">
+        <section class="reader-shell">
+          <a class="back-link" href="#writings">&larr; All writings</a>
+          <article class="reader-article">
+            <p class="eyebrow" id="piece-kicker"></p>
+            <h1 id="piece-title"></h1>
+            <div class="piece-meta" id="piece-meta"></div>
+            <div class="piece-body" id="piece-body"></div>
+            <div class="reader-actions">
+              <button class="button button-secondary" id="copy-link" type="button">
+                Copy Link
+              </button>
+            </div>
+          </article>
+          <aside class="more-writings" aria-labelledby="more-title">
+            <h2 id="more-title">More writings</h2>
+            <div id="more-list"></div>
+          </aside>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy; <span id="year"></span> Testimony Writings. Shared with hope.</p>
+    </footer>
+
+    <script src="data/writings.js"></script>
+    <script src="scripts/app.js"></script>
+  </body>
+</html>
